@@ -2,7 +2,7 @@ import pytest
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
-debug_var = True # Set to True to run in non-headless mode
+debug_var = False # Set to True to run in non-headless mode
 
 @pytest.fixture(scope="session")
 def headless_var():
